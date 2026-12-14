@@ -1,4 +1,4 @@
-.design-1 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: var(--background); color: var(--foreground); overflow: auto; width: 1280px; min-height: 100%; color-scheme: dark; border-color: var(--border); height: 900px; flex-shrink: 0; margin: 0px; box-sizing: border-box; }
+.design-1 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: var(--background); color: var(--foreground); overflow: auto; width: 100%; min-height: 100%; color-scheme: dark; border-color: var(--border); margin: 0px; box-sizing: border-box; }
 .design-2 {  }
 .design-3 {  }
 @media (min-width: 768px) { .design-3 { padding-left: 2rem; padding-right: 2rem; } }
@@ -42,7 +42,7 @@
 .design-35 {  }
 .design-36 {  }
 @media (min-width: 768px) { .design-36 { padding-left: 2rem; padding-right: 2rem; } }
-.design-37 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: var(--background); color: var(--foreground); overflow: auto; width: 1280px; min-height: 100%; color-scheme: dark; border-color: var(--border); height: 920px; flex-shrink: 0; margin: 0px; box-sizing: border-box; }
+.design-37 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: var(--background); color: var(--foreground); overflow: auto; width: 100%; min-height: 100%; color-scheme: dark; border-color: var(--border); margin: 0px; box-sizing: border-box; }
 .design-38 {  }
 .design-39 {  }
 @media (min-width: 768px) { .design-39 { padding-left: 2rem; padding-right: 2rem; } }
@@ -74,7 +74,7 @@
 .design-61 {  }
 .design-62 {  }
 .design-63 {  }
-.design-64 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: var(--background); color: var(--foreground); overflow: auto; width: 1280px; min-height: 100%; color-scheme: dark; border-color: var(--border); height: 920px; flex-shrink: 0; margin: 0px; box-sizing: border-box; }
+.design-64 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: var(--background); color: var(--foreground); overflow: auto; width: 100%; min-height: 100%; color-scheme: dark; border-color: var(--border); margin: 0px; box-sizing: border-box; }
 .design-65 {  }
 .design-66 {  }
 @media (min-width: 768px) { .design-66 { padding-left: 2rem; padding-right: 2rem; } }
