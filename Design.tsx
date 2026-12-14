@@ -1,5 +1,4 @@
 import { Button, Badge, Separator, Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter, Label, Input } from "@zukhruf/shadcn";
-import "@zukhruf/shadcn/styles.css";
 import "./design.css";
 export function DesignPage1() { return (<section className="dark min-h-full bg-background text-foreground antialiased design-1"><header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur design-2"><div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 design-3"><div className="text-lg font-semibold tracking-tight design-4">{"Northline"}</div>
 <nav className="hidden items-center gap-1 design-5" aria-label={"Primary"}><a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-6" href={"/"}>{"Home"}</a>

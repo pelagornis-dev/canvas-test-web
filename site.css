@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "@zukhruf/shadcn/styles.css";
 
 :root {
   color-scheme: dark;
