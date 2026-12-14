@@ -1,7 +1,7 @@
 import { Button, Badge, Separator, Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter, Label, Input } from "@zukhruf/shadcn";
 import "@zukhruf/shadcn/styles.css";
 import "./design.css";
-export function DesignPage1() { return (<section className="min-h-full bg-background text-foreground antialiased design-1"><header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur design-2"><div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 design-3"><div className="text-lg font-semibold tracking-tight design-4">{"Northline"}</div>
+export function DesignPage1() { return (<section className="dark min-h-full bg-background text-foreground antialiased design-1"><header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur design-2"><div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 design-3"><div className="text-lg font-semibold tracking-tight design-4">{"Northline"}</div>
 <nav className="hidden items-center gap-1 design-5" aria-label={"Primary"}><a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-6" href={"/"}>{"Home"}</a>
 <a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-7" href={"/product/"}>{"Product"}</a>
 <a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-8" href={"/contact/"}>{"Contact"}</a></nav>
@@ -22,7 +22,7 @@ export function DesignPage1() { return (<section className="min-h-full bg-backgr
 <CardDescription className="design-33">{"Links like #product become /product/ on publish."}</CardDescription></CardHeader>
 <CardContent className="design-34">{"Each screen is a folder with its own index.html for static hosts."}</CardContent></Card></section></main>
 <footer className="border-t design-35"><div className="mx-auto flex w-full max-w-6xl px-4 py-6 text-sm text-muted-foreground design-36">{"© Northline — built with shadcn in Pelagornis Design"}</div></footer></section>); }
-export function DesignPage2() { return (<section className="min-h-full bg-background text-foreground antialiased design-37"><header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur design-38"><div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 design-39"><div className="text-lg font-semibold tracking-tight design-40">{"Northline"}</div>
+export function DesignPage2() { return (<section className="dark min-h-full bg-background text-foreground antialiased design-37"><header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur design-38"><div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 design-39"><div className="text-lg font-semibold tracking-tight design-40">{"Northline"}</div>
 <nav className="hidden items-center gap-1 design-41" aria-label={"Primary"}><a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-42" href={"/"}>{"Home"}</a>
 <a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-43" href={"/product/"}>{"Product"}</a>
 <a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-44" href={"/contact/"}>{"Contact"}</a></nav>
@@ -37,7 +37,7 @@ export function DesignPage2() { return (<section className="min-h-full bg-backgr
 <CardDescription className="design-60">{"Vite + Tailwind site output."}</CardDescription></CardHeader>
 <CardContent className="design-61">{"Git Publish pushes the folder routes to GitHub without hand-editing the tree."}</CardContent>
 <CardFooter className="design-62"><Button className="design-63" focusableWhenDisabled={false} nativeButton={true} variant={"secondary"} size={"sm"}>{"See contact"}</Button></CardFooter></Card></section></main></section>); }
-export function DesignPage3() { return (<section className="min-h-full bg-background text-foreground antialiased design-64"><header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur design-65"><div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 design-66"><div className="text-lg font-semibold tracking-tight design-67">{"Northline"}</div>
+export function DesignPage3() { return (<section className="dark min-h-full bg-background text-foreground antialiased design-64"><header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur design-65"><div className="mx-auto flex w-full max-w-6xl items-center justify-between gap-4 px-4 py-4 design-66"><div className="text-lg font-semibold tracking-tight design-67">{"Northline"}</div>
 <nav className="hidden items-center gap-1 design-68" aria-label={"Primary"}><a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-69" href={"/"}>{"Home"}</a>
 <a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-70" href={"/product/"}>{"Product"}</a>
 <a className="rounded-md px-3 py-2 text-sm text-muted-foreground hover:text-foreground design-71" href={"/contact/"}>{"Contact"}</a></nav>
