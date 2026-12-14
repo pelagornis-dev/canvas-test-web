@@ -1,0 +1,111 @@
+.design-1 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: hsl(0 0% 100%); color: hsl(240 10% 3.9%); overflow: auto; width: 1280px; min-height: 100%; height: 900px; flex-shrink: 0; margin: 0px; box-sizing: border-box; }
+.design-2 {  }
+.design-3 {  }
+@media (min-width: 768px) { .design-3 { padding-left: 2rem; padding-right: 2rem; } }
+.design-4 {  }
+.design-5 {  }
+@media (min-width: 768px) { .design-5 { display: flex; } }
+.design-6 {  }
+.design-7 {  }
+.design-8 {  }
+.design-9 {  }
+.design-10 {  }
+@media (min-width: 768px) { .design-10 { gap: 4rem; padding-left: 2rem; padding-right: 2rem; padding-top: 4rem; padding-bottom: 4rem; } }
+.design-11 {  }
+.design-12 {  }
+.design-13 {  }
+@media (min-width: 768px) { .design-13 { font-size: 3.5rem; line-height: 1.05; } }
+.design-14 {  }
+@media (min-width: 768px) { .design-14 { font-size: 1.125rem; line-height: 1.7; } }
+.design-15 {  }
+@media (min-width: 640px) { .design-15 { flex-direction: row; align-items: center; } }
+.design-16 {  }
+.design-17 {  }
+.design-18 {  }
+.design-19 {  }
+@media (min-width: 768px) { .design-19 { grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; } }
+.design-20 { width: 100%; min-width: 0; }
+.design-21 {  }
+.design-22 {  }
+.design-23 {  }
+.design-24 {  }
+.design-25 { width: 100%; min-width: 0; }
+.design-26 {  }
+.design-27 {  }
+.design-28 {  }
+.design-29 {  }
+.design-30 { width: 100%; min-width: 0; }
+.design-31 {  }
+.design-32 {  }
+.design-33 {  }
+.design-34 {  }
+.design-35 {  }
+.design-36 {  }
+@media (min-width: 768px) { .design-36 { padding-left: 2rem; padding-right: 2rem; } }
+.design-37 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: hsl(0 0% 100%); color: hsl(240 10% 3.9%); overflow: auto; width: 1280px; min-height: 100%; height: 920px; flex-shrink: 0; margin: 0px; box-sizing: border-box; }
+.design-38 {  }
+.design-39 {  }
+@media (min-width: 768px) { .design-39 { padding-left: 2rem; padding-right: 2rem; } }
+.design-40 {  }
+.design-41 {  }
+@media (min-width: 768px) { .design-41 { display: flex; } }
+.design-42 {  }
+.design-43 {  }
+.design-44 {  }
+.design-45 {  }
+.design-46 {  }
+@media (min-width: 768px) { .design-46 { gap: 2.5rem; padding-left: 2rem; padding-right: 2rem; padding-top: 4rem; } }
+.design-47 {  }
+@media (min-width: 768px) { .design-47 { font-size: 3rem; } }
+.design-48 {  }
+.design-49 {  }
+@media (min-width: 768px) { .design-49 { grid-template-columns: 1fr 1fr; gap: 1.5rem; } }
+.design-50 { width: 100%; min-width: 0; }
+.design-51 {  }
+.design-52 {  }
+.design-53 {  }
+.design-54 {  }
+.design-55 {  }
+.design-56 {  }
+.design-57 { width: 100%; min-width: 0; }
+.design-58 {  }
+.design-59 {  }
+.design-60 {  }
+.design-61 {  }
+.design-62 {  }
+.design-63 {  }
+.design-64 { padding: 24px; display: flex; flex-direction: column; gap: 16px; background: hsl(0 0% 100%); color: hsl(240 10% 3.9%); overflow: auto; width: 1280px; min-height: 100%; height: 920px; flex-shrink: 0; margin: 0px; box-sizing: border-box; }
+.design-65 {  }
+.design-66 {  }
+@media (min-width: 768px) { .design-66 { padding-left: 2rem; padding-right: 2rem; } }
+.design-67 {  }
+.design-68 {  }
+@media (min-width: 768px) { .design-68 { display: flex; } }
+.design-69 {  }
+.design-70 {  }
+.design-71 {  }
+.design-72 {  }
+.design-73 {  }
+@media (min-width: 768px) { .design-73 { grid-template-columns: minmax(0,1.1fr) minmax(0,0.9fr); gap: 3rem; padding-left: 2rem; padding-right: 2rem; padding-top: 4rem; align-items: start; } }
+.design-74 {  }
+.design-75 {  }
+@media (min-width: 768px) { .design-75 { font-size: 3rem; } }
+.design-76 {  }
+.design-77 {  }
+.design-78 {  }
+.design-79 {  }
+.design-80 {  }
+.design-81 {  }
+.design-82 {  }
+.design-83 {  }
+.design-84 {  }
+.design-85 {  }
+.design-86 {  }
+.design-87 {  }
+.design-88 {  }
+.design-89 {  }
+.design-90 {  }
+.design-91 {  }
+.design-92 {  }
+.design-93 {  }
+.design-94 {  }
